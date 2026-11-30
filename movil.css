@@ -280,4 +280,36 @@
   .contacto-fila-doble .campo-grupo {
     width: 100%;
   }
+
+  .btn-arriba {
+    bottom: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .estado-disponible {
+    font-size: 13px;
+  }
+
+  .proy-filtro {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .pie-enlaces {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modal-img {
+    height: 190px;
+  }
+
+  .modal-cuerpo {
+    padding: 20px;
+  }
+
+  .modal-cuerpo h3 {
+    font-size: 22px;
+  }
 }

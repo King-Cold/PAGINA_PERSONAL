@@ -49,12 +49,18 @@
       <div class="ancho margen portada">
         <!-- Columna izquierda: información personal -->
         <div class="portada-texto">
-          <p class="profesion">
-            <span class="icono-codigo">
-              <i class="fa-solid fa-code"></i>
-            </span>
-            Ingeniero en sistemas Computacionales
-          </p>
+          <div class="portada-badges">
+            <p class="profesion">
+              <span class="icono-codigo">
+                <i class="fa-solid fa-code"></i>
+              </span>
+              Ingeniero en sistemas Computacionales
+            </p>
+            <p class="estado-disponible">
+              <span class="punto-pulso"></span>
+              Disponible para proyectos
+            </p>
+          </div>
 
           <p class="saludo">HOLA, SOY</p>
 
@@ -80,7 +86,9 @@
 
           <!-- Botones de acción -->
           <div class="acciones">
-            <a class="boton boton-principal centrar" href="https://tecnm9-my.sharepoint.com/personal/le22080705_merida_tecnm_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments%2FCV%20RODRIGO%20ALEJANDRO%20CHI%20CATZIM%20%282%29%2Epdf&parent=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments&ga=1" target="_blank" rel="noopener noreferrer">
+            <a class="boton boton-principal centrar"
+              href="https://tecnm9-my.sharepoint.com/personal/le22080705_merida_tecnm_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments%2FCV%20RODRIGO%20ALEJANDRO%20CHI%20CATZIM%20%282%29%2Epdf&parent=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments&ga=1"
+              target="_blank" rel="noopener noreferrer">
               Descargar CV
               <i class="fa-solid fa-circle-chevron-down"></i>
             </a>
@@ -109,7 +117,8 @@
               </a>
             </li>
             <li>
-              <a href="https://www.instagram.com/rodri_chi?stkn=MWpod2hlM3VyMjYzOA==" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.instagram.com/rodri_chi?stkn=MWpod2hlM3VyMjYzOA==" target="_blank"
+                rel="noopener noreferrer">
                 <i class="fa-brands fa-instagram"></i>
               </a>
             </li>
@@ -1131,9 +1140,17 @@
       <!-- Parte inferior gris claro: tarjetas de proyectos -->
       <div class="proy-fondo-tarjetas">
         <div class="ancho margen">
+          <!-- Filtros interactivos de proyectos -->
+          <div class="proy-filtros">
+            <button class="proy-filtro activo" type="button" data-filtro="todos">Todos</button>
+            <button class="proy-filtro" type="button" data-filtro="pwa">PWA</button>
+            <button class="proy-filtro" type="button" data-filtro="web">Web App</button>
+            <button class="proy-filtro" type="button" data-filtro="frontend">Frontend</button>
+          </div>
+
           <!-- Fila superior: proyecto destacado + tarjeta lateral -->
           <div class="proy-fila-superior">
-            <article class="proy-destacada">
+            <article class="proy-destacada proy-item" data-categoria="pwa">
               <figure class="proy-destacada-img">
                 <img src="img/proyectos/puritronic-pwa.png" alt="Purificadora Puritronic Hocabá PWA">
               </figure>
@@ -1159,17 +1176,17 @@
                 </p>
               </div>
 
-              <a class="proy-btn-ir" href="#">
+              <a class="proy-btn-ir" href="#" data-titulo="Purificadora Puritronic Hocabá (PWA)" data-desc="Sistema web progresivo para la gestión de pedidos, inventario y control financiero de una purificadora de agua con soporte offline." data-img="img/proyectos/puritronic-pwa.png" data-fecha="2026 - 2027 | En desarrollo">
                 <i class="fa-solid fa-angle-right"></i>
               </a>
             </article>
 
-            <article class="proy-tarjeta">
+            <article class="proy-tarjeta proy-item" data-categoria="web">
               <div class="proy-card-media">
                 <figure class="proy-card-img">
                   <img src="img/proyectos/inventario-temozon.png" alt="Sistema de Inventario Temozón">
                 </figure>
-                <a class="proy-btn-ir" href="#">
+                <a class="proy-btn-ir" href="#" data-titulo="Sistema de Inventario Temozón" data-desc="Aplicación web para el control de productos, stock, alertas de caducidad y códigos de barras desarrollada con PHP y MySQL." data-img="img/proyectos/inventario-temozon.png" data-fecha="2024 | Completado">
                   <i class="fa-solid fa-angle-right"></i>
                 </a>
               </div>
@@ -1202,12 +1219,12 @@
             </button>
 
             <div class="proy-fila-inferior">
-              <article class="proy-tarjeta">
+              <article class="proy-tarjeta proy-item" data-categoria="web">
                 <div class="proy-card-media">
                   <figure class="proy-card-img">
                     <img src="img/proyectos/mayakab-tienda.png" alt="Mayakab Tienda Artesanal">
                   </figure>
-                  <a class="proy-btn-ir" href="#">
+                  <a class="proy-btn-ir" href="#" data-titulo="Mayakab – Tienda Artesanal" data-desc="Prototipo de tienda en línea para artesanías con carrito de compras y gestión de productos." data-img="img/proyectos/mayakab-tienda.png" data-fecha="2024 | Completado">
                     <i class="fa-solid fa-angle-right"></i>
                   </a>
                 </div>
@@ -1232,12 +1249,12 @@
                 </div>
               </article>
 
-              <article class="proy-tarjeta">
+              <article class="proy-tarjeta proy-item" data-categoria="web">
                 <div class="proy-card-media">
                   <figure class="proy-card-img">
                     <img src="img/proyectos/gestion-pedidos.png" alt="Sistema de Gestión de Pedidos">
                   </figure>
-                  <a class="proy-btn-ir" href="#">
+                  <a class="proy-btn-ir" href="#" data-titulo="Sistema de Gestión de Pedidos" data-desc="Aplicación web para la administración de pedidos, clientes y reportes de ventas." data-img="img/proyectos/gestion-pedidos.png" data-fecha="2025 | Completado">
                     <i class="fa-solid fa-angle-right"></i>
                   </a>
                 </div>
@@ -1262,12 +1279,12 @@
                 </div>
               </article>
 
-              <article class="proy-tarjeta">
+              <article class="proy-tarjeta proy-item" data-categoria="frontend">
                 <div class="proy-card-media">
                   <figure class="proy-card-img">
                     <img src="img/proyectos/portafolio-personal.png" alt="Portafolio Personal">
                   </figure>
-                  <a class="proy-btn-ir" href="#">
+                  <a class="proy-btn-ir" href="#" data-titulo="Portafolio Personal" data-desc="Sitio web personal y profesional enfocado en diseño UI/UX limpio, responsivo y rendimiento frontend." data-img="img/proyectos/portafolio-personal.png" data-fecha="2026 | En desarrollo">
                     <i class="fa-solid fa-angle-right"></i>
                   </a>
                 </div>
@@ -1325,6 +1342,17 @@
             o simplemente para conectar. Será un gusto poder platicar contigo.
           </p>
 
+          <div class="contacto-directo">
+            <a class="contacto-pill" href="mailto:chirodrigo497@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span>chirodrigo497@gmail.com</span>
+            </a>
+            <div class="contacto-pill">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Hocabá, Yucatán, México</span>
+            </div>
+          </div>
+
           <div class="contacto-nota">
             <div class="subtitulo-fila">
               <span class="linea-blanca"></span>
@@ -1370,6 +1398,11 @@
               <i class="fa-solid fa-paper-plane"></i>
               <span>Enviar mensaje</span>
             </button>
+
+            <p class="mensaje-exito" id="mensaje_exito">
+              <i class="fa-solid fa-circle-check"></i>
+              ¡Gracias por tu mensaje! Te responderé lo antes posible.
+            </p>
           </form>
         </div>
       </div>
@@ -1399,7 +1432,20 @@
           </ul>
         </div>
 
+        <div class="pie-navegacion">
+          <h4>Navegación</h4>
+          <ul class="pie-enlaces">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#educacion">Educación</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+          </ul>
+        </div>
+
         <div class="pie-contacto">
+          <h4>Contacto directo</h4>
           <a href="mailto:chirodrigo497@gmail.com">
             <i class="fa-solid fa-envelope"></i>
             <span>chirodrigo497@gmail.com</span>
@@ -1408,6 +1454,12 @@
             <i class="fa-solid fa-location-dot"></i>
             <span>Hocabá, Yucatán, México</span>
           </p>
+          <div class="pie-redes">
+            <a href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+            <a href="https://x.com/RodrigoChi15" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.facebook.com/rodrigoalejando.chicatzim/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/rodri_chi?stkn=MWpod2hlM3VyMjYzOA==" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+          </div>
         </div>
       </div>
 
@@ -1418,7 +1470,35 @@
     </div>
   </footer>
 
-  <!-- Script para abrir y cerrar el menú en tablet y móvil -->
+  <!-- Modal de vista previa de proyecto -->
+  <div class="modal-fondo" id="modal_proyecto">
+    <div class="modal-caja">
+      <button class="modal-cerrar" id="btn_cerrar_modal" type="button">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <figure class="modal-img">
+        <img id="modal_img" src="img/proyectos/puritronic-pwa.png" alt="Vista previa del proyecto">
+      </figure>
+      <div class="modal-cuerpo">
+        <span class="modal-fecha" id="modal_fecha"></span>
+        <h3 id="modal_titulo"></h3>
+        <p id="modal_desc"></p>
+        <div class="modal-acciones">
+          <a class="boton boton-principal centrar" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+            Ver en GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón flotante para volver arriba -->
+  <a href="#inicio" class="btn-arriba" id="btn_arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- Script para menú móvil, filtros, modal, formulario y scroll -->
   <script>
     $("#btn_menu").click(function () {
       $("#caja_menu").toggleClass("activo");
@@ -1426,6 +1506,64 @@
 
     $("#caja_menu a").click(function () {
       $("#caja_menu").removeClass("activo");
+    });
+
+    $(".proy-filtro").click(function () {
+      let filtro = $(this).data("filtro");
+      $(".proy-filtro").removeClass("activo");
+      $(this).addClass("activo");
+
+      if (filtro === "todos") {
+        $(".proy-item").show();
+      } else {
+        $(".proy-item").hide();
+        $('.proy-item[data-categoria="' + filtro + '"]').show();
+      }
+    });
+
+    $(".proy-btn-ir").click(function (e) {
+      e.preventDefault();
+      $("#modal_titulo").text($(this).data("titulo"));
+      $("#modal_desc").text($(this).data("desc"));
+      $("#modal_img").attr("src", $(this).data("img"));
+      $("#modal_fecha").text($(this).data("fecha"));
+      $("#modal_proyecto").addClass("abierto");
+    });
+
+    $("#btn_cerrar_modal, #modal_proyecto").click(function (e) {
+      if (e.target === this || $(e.target).closest("#btn_cerrar_modal").length) {
+        $("#modal_proyecto").removeClass("abierto");
+      }
+    });
+
+    $(".contacto-form").submit(function (e) {
+      e.preventDefault();
+      $("#mensaje_exito").addClass("visible");
+      this.reset();
+      setTimeout(function () {
+        $("#mensaje_exito").removeClass("visible");
+      }, 4500);
+    });
+
+    $(window).scroll(function () {
+      let scrollActual = $(window).scrollTop();
+
+      if (scrollActual > 400) {
+        $("#btn_arriba").addClass("visible");
+      } else {
+        $("#btn_arriba").removeClass("visible");
+      }
+
+      $("main section").each(function () {
+        let inicio = $(this).offset().top - 140;
+        let fin = inicio + $(this).outerHeight();
+        let id = $(this).attr("id");
+
+        if (scrollActual >= inicio && scrollActual < fin) {
+          $(".menu a").removeClass("enlace-activo");
+          $('.menu a[href="#' + id + '"]').addClass("enlace-activo");
+        }
+      });
     });
   </script>
 </body>
