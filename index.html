@@ -5,13 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Portafolio personal de Rodrigo Alejandro Chi Catzim - Ingeniero en Sistemas Computacionales">
+    content="Portafolio personal de Rodrigo Alejandro Chi Catzim - Ingeniero en Sistemas Computacionales y Desarrollador Web Full-Stack.">
+  <meta property="og:title" content="Rodrigo Alejandro Chi Catzim | Desarrollador Web Full-Stack">
+  <meta property="og:description" content="Portafolio de desarrollo web, sistemas a medida, frontend y bases de datos. Disponible para proyectos y colaboraciones.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/proyectos/portafolio-personal.png">
   <link rel="icon" type="image/svg+xml" href="img/marca/favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="tablet.css">
   <link rel="stylesheet" href="movil.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
   <title>Rodrigo Chi | Portafolio</title>
 </head>
 
@@ -48,19 +54,13 @@
     <section class="seccion-inicio" id="inicio">
       <div class="ancho margen portada">
         <!-- Columna izquierda: información personal -->
-        <div class="portada-texto">
-          <div class="portada-badges">
-            <p class="profesion">
-              <span class="icono-codigo">
-                <i class="fa-solid fa-code"></i>
-              </span>
-              Ingeniero en sistemas Computacionales
-            </p>
-            <p class="estado-disponible">
-              <span class="punto-pulso"></span>
-              Disponible para proyectos
-            </p>
-          </div>
+        <div class="portada-texto wow animate__fadeInLeft">
+          <p class="profesion">
+            <span class="icono-codigo">
+              <i class="fa-solid fa-code"></i>
+            </span>
+            Ingeniero en Sistemas Computacionales
+          </p>
 
           <p class="saludo">HOLA, SOY</p>
 
@@ -86,9 +86,7 @@
 
           <!-- Botones de acción -->
           <div class="acciones">
-            <a class="boton boton-principal centrar"
-              href="https://tecnm9-my.sharepoint.com/personal/le22080705_merida_tecnm_mx/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments%2FCV%20RODRIGO%20ALEJANDRO%20CHI%20CATZIM%20%282%29%2Epdf&parent=%2Fpersonal%2Fle22080705%5Fmerida%5Ftecnm%5Fmx%2FDocuments&ga=1"
-              target="_blank" rel="noopener noreferrer">
+            <a class="boton boton-principal centrar" href="docs/CV-Rodrigo-Alejandro-Chi-Catzim.pdf" download>
               Descargar CV
               <i class="fa-solid fa-circle-chevron-down"></i>
             </a>
@@ -136,7 +134,7 @@
         </div>
 
         <!-- Columna derecha: composición de imágenes dentro de figure -->
-        <figure class="portada-imagen">
+        <figure class="portada-imagen wow animate__fadeInRight">
           <img class="patron" src="img/inicio/patron.svg" alt="">
           <img class="circulo" src="img/inicio/circulo.svg" alt="">
           <img class="sombra" src="img/inicio/sombra.png" alt="">
@@ -156,7 +154,7 @@
       </div>
 
       <!-- Bloque 1: ¿Quién soy? -->
-      <div class="ancho margen sobre-mi-bloque">
+      <div class="ancho margen sobre-mi-bloque wow animate__fadeInUp">
         <div class="sobre-mi-texto">
           <div class="subtitulo-fila">
             <span class="linea-azul"></span>
@@ -167,42 +165,61 @@
             Soy un estudiante de Ingeniería en Sistemas Computacionales,
             apasionado por la tecnología, el desarrollo web y las bases de
             datos. Me gusta resolver problemas, aprender cosas nuevas y crear
-            soluciones que realmente aporten valor.
+            soluciones digitales claras que realmente aporten valor.
           </p>
+
+          <div class="sobre-mi-pilares">
+            <span><i class="fa-solid fa-check"></i> Enfoque Frontend & UI</span>
+            <span><i class="fa-solid fa-check"></i> Bases de datos sólidas</span>
+            <span><i class="fa-solid fa-check"></i> Mejora continua</span>
+          </div>
+
+          <a class="sobre-mi-enlace" href="#proyectos">
+            <span>Explorar mis proyectos</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
         </div>
 
         <div class="sobre-mi-datos">
           <div class="tarjeta-datos">
             <div class="dato-item">
-              <span class="circulo-icono icono-azul">
+              <span class="dato-icono icono-azul">
                 <i class="fa-solid fa-user"></i>
               </span>
-              <h4>NOMBRE</h4>
-              <p>Rodrigo Alejandro Chi Catzim</p>
+              <div class="dato-info">
+                <h4>NOMBRE</h4>
+                <p>Rodrigo Alejandro Chi Catzim</p>
+              </div>
             </div>
 
             <div class="dato-item">
-              <span class="circulo-icono icono-turquesa">
+              <span class="dato-icono icono-turquesa">
                 <i class="fa-solid fa-location-dot"></i>
               </span>
-              <h4>UBICACIÓN</h4>
-              <p>Hocabá, Yucatán, México</p>
+              <div class="dato-info">
+                <h4>UBICACIÓN</h4>
+                <p>Hocabá, Yucatán, México</p>
+              </div>
             </div>
 
             <div class="dato-item">
-              <span class="circulo-icono icono-azul">
+              <span class="dato-icono icono-azul">
                 <i class="fa-solid fa-code"></i>
               </span>
-              <h4>PERFIL</h4>
-              <p>Desarrollo de software</p>
+              <div class="dato-info">
+                <h4>PERFIL</h4>
+                <p>Desarrollo de software</p>
+              </div>
             </div>
 
             <div class="dato-item">
-              <span class="circulo-icono icono-turquesa">
+              <span class="dato-icono icono-turquesa">
                 <i class="fa-solid fa-desktop"></i>
               </span>
-              <h4>ÁREA DE INTERÉS</h4>
-              <p>Desarrollo web y tecnología</p>
+              <div class="dato-info">
+                <h4>ÁREA DE INTERÉS</h4>
+                <p>Desarrollo web y tecnología</p>
+              </div>
             </div>
           </div>
 
@@ -221,9 +238,23 @@
       <!-- Bloque 2: Mis principales intereses -->
       <div class="fondo-claro">
         <div class="ancho margen intereses-bloque">
+          <div class="bloque-encabezado">
+            <div>
+              <div class="subtitulo-fila">
+                <span class="linea-azul"></span>
+                <p class="subtitulo-seccion">LO QUE ME INTERESA</p>
+              </div>
+              <h3 class="titulo-seccion">Mis principales <span>intereses</span></h3>
+            </div>
+            <p class="texto-seccion bloque-encabezado-desc">
+              Estas son las áreas que más me apasionan y en las que disfruto
+              aprender, experimentar y desarrollarme cada día.
+            </p>
+          </div>
+
           <div class="tarjeta-intereses">
-            <div class="interes-item">
-              <span class="circulo-icono icono-azul">
+            <article class="interes-item borde-top-azul">
+              <span class="interes-icono icono-azul">
                 <i class="fa-solid fa-star"></i>
               </span>
               <h4>Creatividad</h4>
@@ -231,92 +262,86 @@
                 Encontrar diferentes maneras de convertir una idea en algo claro,
                 funcional y visualmente atractivo.
               </p>
-            </div>
+            </article>
 
-            <div class="interes-item">
-              <span class="circulo-icono icono-turquesa">
+            <article class="interes-item borde-top-turquesa">
+              <span class="interes-icono icono-turquesa">
                 <i class="fa-solid fa-lightbulb"></i>
               </span>
               <h4>Aprendizaje</h4>
               <p>
                 Explorar nuevas ideas, herramientas y conocimientos que me
-                permitan seguir evolucionando.
+                permitan seguir evolucionando constantemente.
               </p>
-            </div>
+            </article>
 
-            <div class="interes-item">
-              <span class="circulo-icono icono-azul">
+            <article class="interes-item borde-top-azul">
+              <span class="interes-icono icono-azul">
                 <i class="fa-solid fa-puzzle-piece"></i>
               </span>
               <h4>Resolución de problemas</h4>
               <p>
                 Analizar situaciones desde diferentes perspectivas hasta
-                encontrar una solución adecuada.
+                encontrar una solución limpia y adecuada.
               </p>
-            </div>
-          </div>
-
-          <div class="intereses-texto">
-            <div class="subtitulo-fila subtitulo-derecha">
-              <p class="subtitulo-seccion">LO QUE ME INTERESA</p>
-              <span class="linea-azul"></span>
-            </div>
-            <h3 class="titulo-seccion">Mis principales <span>intereses</span></h3>
-            <p class="texto-seccion">
-              Estas son algunas de las áreas que más me apasiona y en la que
-              disfruto aprender y desarrollarme:
-            </p>
+            </article>
           </div>
         </div>
       </div>
 
-      <!-- Bloque 3: Como hago las cosas -->
+      <!-- Bloque 3: Cómo hago las cosas -->
       <div class="ancho margen trabajo-bloque">
-        <div class="trabajo-texto">
-          <div class="subtitulo-fila">
-            <span class="linea-azul"></span>
-            <p class="subtitulo-seccion">MI FORMA DE TRABAJAR</p>
+        <div class="bloque-encabezado">
+          <div>
+            <div class="subtitulo-fila">
+              <span class="linea-azul"></span>
+              <p class="subtitulo-seccion">MI FORMA DE TRABAJAR</p>
+            </div>
+            <h3 class="titulo-seccion">Cómo hago <span>las cosas</span></h3>
           </div>
-          <h3 class="titulo-seccion">Como hago las cosas</h3>
-          <p class="texto-seccion">
+          <p class="texto-seccion bloque-encabezado-desc">
             Me gusta mantener una buena organización, ser constante y trabajar
-            en equipo. Creo en la comunicación, la disciplina y en la mejora
+            en equipo. Creo en la comunicación, la disciplina y la mejora
             continua para lograr grandes resultados.
           </p>
         </div>
 
         <div class="trabajo-pasos">
-          <div class="paso-item">
+          <article class="paso-item">
+            <span class="paso-numero">01</span>
             <figure class="paso-figura">
               <img src="img/sobre-mi/paso-analizar.svg" alt="Ilustración de analizar">
             </figure>
             <h4 class="paso-azul">Analizar</h4>
             <p>Comprender el problema antes de buscar una solución.</p>
-          </div>
+          </article>
 
-          <div class="paso-item">
+          <article class="paso-item">
+            <span class="paso-numero">02</span>
             <figure class="paso-figura">
               <img src="img/sobre-mi/paso-explorar.svg" alt="Ilustración de explorar">
             </figure>
             <h4 class="paso-turquesa">Explorar</h4>
             <p>Investigar posibilidades y considerar diferentes alternativas.</p>
-          </div>
+          </article>
 
-          <div class="paso-item">
+          <article class="paso-item">
+            <span class="paso-numero">03</span>
             <figure class="paso-figura">
               <img src="img/sobre-mi/paso-crear.svg" alt="Ilustración de crear">
             </figure>
             <h4 class="paso-azul">Crear</h4>
-            <p>Convertir una idea en una solución concreta.</p>
-          </div>
+            <p>Convertir una idea en una solución concreta y funcional.</p>
+          </article>
 
-          <div class="paso-item">
+          <article class="paso-item">
+            <span class="paso-numero">04</span>
             <figure class="paso-figura">
               <img src="img/sobre-mi/paso-mejorar.svg" alt="Ilustración de mejorar">
             </figure>
             <h4 class="paso-turquesa">Mejorar</h4>
             <p>Revisar el resultado y buscar oportunidades de mejora.</p>
-          </div>
+          </article>
         </div>
       </div>
 
@@ -332,6 +357,7 @@
               Siempre hay algo nuevo que
               <span>aprender, construir y mejorar.</span>
             </p>
+            <span class="frase-autor">— Rodrigo Alejandro Chi Catzim</span>
           </div>
         </div>
       </div>
@@ -358,7 +384,7 @@
 
         <!-- Línea de tiempo académica -->
         <div class="edu-timeline">
-          <article class="edu-tarjeta">
+          <article class="edu-tarjeta wow animate__fadeInUp">
             <span class="edu-punto punto-turquesa"></span>
             <figure class="edu-img">
               <img src="img/educacion/itm.png" alt="Instituto Tecnológico de Mérida">
@@ -373,7 +399,7 @@
               </div>
               <h3>Ingeniería en Sistemas Computacionales</h3>
               <p class="edu-institucion">
-                <i class="fa-solid fa-graduation-cap"></i>
+                <i class="fa-solid fa-building-columns"></i>
                 Instituto Tecnológico de Mérida
               </p>
               <p class="edu-descripcion borde-turquesa">
@@ -390,7 +416,7 @@
             </div>
           </article>
 
-          <article class="edu-tarjeta">
+          <article class="edu-tarjeta wow animate__fadeInUp" data-wow-delay="0.1s">
             <span class="edu-punto punto-azul"></span>
             <figure class="edu-img">
               <img src="img/educacion/cbta.jpg" alt="Centro de Bachillerato Tecnológico Agropecuario">
@@ -405,7 +431,7 @@
               </div>
               <h3>Técnico en Ofimática</h3>
               <p class="edu-institucion">
-                <i class="fa-solid fa-graduation-cap"></i>
+                <i class="fa-solid fa-building-columns"></i>
                 Centro de Bachillerato Tecnológico Agropecuario (CBTA 283)
               </p>
               <p class="edu-descripcion borde-azul">
@@ -422,7 +448,7 @@
             </div>
           </article>
 
-          <article class="edu-tarjeta">
+          <article class="edu-tarjeta wow animate__fadeInUp" data-wow-delay="0.2s">
             <span class="edu-punto punto-amarillo"></span>
             <figure class="edu-img">
               <img src="img/educacion/secundaria.jpg" alt="Taller de Informática en secundaria">
@@ -437,7 +463,7 @@
               </div>
               <h3>Taller de Informática</h3>
               <p class="edu-institucion">
-                <i class="fa-solid fa-graduation-cap"></i>
+                <i class="fa-solid fa-building-columns"></i>
                 Educación Secundaria
               </p>
               <p class="edu-descripcion borde-amarillo">
@@ -456,7 +482,7 @@
         </div>
 
         <!-- Certificaciones y cursos -->
-        <div class="cert-encabezado">
+        <div class="cert-encabezado wow animate__fadeInUp">
           <span class="cert-icono-titulo">
             <i class="fa-solid fa-award"></i>
           </span>
@@ -470,10 +496,13 @@
         </div>
 
         <div class="cert-grid">
-          <article class="cert-tarjeta cert-oscura">
-            <figure class="cert-logo">
-              <img src="img/habilidades/sql.svg" alt="Logo de SQL">
-            </figure>
+          <article class="cert-tarjeta cert-borde-azul wow animate__fadeInUp">
+            <div class="cert-top-fila">
+              <figure class="cert-logo">
+                <img src="img/habilidades/sql.svg" alt="Logo de SQL">
+              </figure>
+              <span class="cert-tipo tipo-azul">Curso</span>
+            </div>
             <h4>SQL</h4>
             <div class="cert-proveedor">
               <figure class="cert-proveedor-img">
@@ -481,17 +510,19 @@
               </figure>
               <span>Oracle</span>
             </div>
-            <span class="cert-tipo tipo-oscuro">Curso</span>
             <a class="cert-link" href="#">
               <span>Ver certificado</span>
-              <i class="fa-solid fa-angle-right"></i>
+              <i class="fa-solid fa-arrow-right"></i>
             </a>
           </article>
 
-          <article class="cert-tarjeta cert-clara cert-destacada">
-            <figure class="cert-logo">
-              <img src="img/habilidades/javascript.svg" alt="Logo de JavaScript">
-            </figure>
+          <article class="cert-tarjeta cert-borde-amarillo wow animate__fadeInUp" data-wow-delay="0.1s">
+            <div class="cert-top-fila">
+              <figure class="cert-logo">
+                <img src="img/habilidades/javascript.svg" alt="Logo de JavaScript">
+              </figure>
+              <span class="cert-tipo tipo-amarillo">Certificación</span>
+            </div>
             <h4>JavaScript / Frontend</h4>
             <div class="cert-proveedor">
               <figure class="cert-proveedor-img">
@@ -499,17 +530,19 @@
               </figure>
               <span>Platzi</span>
             </div>
-            <span class="cert-tipo tipo-claro">Certificación</span>
             <a class="cert-link" href="#">
               <span>Ver certificado</span>
-              <i class="fa-solid fa-angle-right"></i>
+              <i class="fa-solid fa-arrow-right"></i>
             </a>
           </article>
 
-          <article class="cert-tarjeta cert-clara">
-            <figure class="cert-logo">
-              <img src="img/habilidades/react.svg" alt="Logo de React">
-            </figure>
+          <article class="cert-tarjeta cert-borde-turquesa wow animate__fadeInUp" data-wow-delay="0.2s">
+            <div class="cert-top-fila">
+              <figure class="cert-logo">
+                <img src="img/habilidades/react.svg" alt="Logo de React">
+              </figure>
+              <span class="cert-tipo tipo-turquesa">Certificación</span>
+            </div>
             <h4>React</h4>
             <div class="cert-proveedor">
               <figure class="cert-proveedor-img">
@@ -517,17 +550,19 @@
               </figure>
               <span>Udemy</span>
             </div>
-            <span class="cert-tipo tipo-claro">Certificación</span>
             <a class="cert-link" href="#">
               <span>Ver certificado</span>
-              <i class="fa-solid fa-angle-right"></i>
+              <i class="fa-solid fa-arrow-right"></i>
             </a>
           </article>
 
-          <article class="cert-tarjeta cert-oscura">
-            <figure class="cert-logo">
-              <img src="img/habilidades/python.svg" alt="Logo de Python">
-            </figure>
+          <article class="cert-tarjeta cert-borde-azul wow animate__fadeInUp" data-wow-delay="0.3s">
+            <div class="cert-top-fila">
+              <figure class="cert-logo">
+                <img src="img/habilidades/python.svg" alt="Logo de Python">
+              </figure>
+              <span class="cert-tipo tipo-azul">Curso</span>
+            </div>
             <h4>Python</h4>
             <div class="cert-proveedor">
               <figure class="cert-proveedor-img">
@@ -535,10 +570,9 @@
               </figure>
               <span>Platzi</span>
             </div>
-            <span class="cert-tipo tipo-oscuro">Curso</span>
             <a class="cert-link" href="#">
               <span>Ver certificado</span>
-              <i class="fa-solid fa-angle-right"></i>
+              <i class="fa-solid fa-arrow-right"></i>
             </a>
           </article>
         </div>
@@ -577,18 +611,23 @@
 
         <!-- Tarjetas de experiencia laboral -->
         <div class="exp-lista">
-          <article class="exp-tarjeta">
+          <article class="exp-tarjeta wow animate__fadeInUp">
             <figure class="exp-img">
               <img src="img/experiencia/purificadora.png" alt="Desarrollo web en Empresa Purificadora de Agua">
             </figure>
 
             <div class="exp-contenido">
               <div class="exp-superior">
-                <span class="exp-badge exp-badge-amarillo">Desarrollo web</span>
-                <span class="exp-subetiqueta">Trayectoria inicial</span>
+                <div class="exp-superior-izq">
+                  <span class="exp-badge exp-badge-amarillo">Desarrollo web</span>
+                  <span class="exp-subetiqueta">Trayectoria inicial</span>
+                </div>
+                <span class="exp-periodo">
+                  <i class="fa-solid fa-calendar-days"></i> 2024 - 2025
+                </span>
               </div>
 
-              <h3>Desarrollador Web - <span>Empresa Purificadora de Agua</span></h3>
+              <h3>Desarrollador Web – <span>Empresa Purificadora de Agua</span></h3>
 
               <p class="exp-descripcion">
                 Desarrollo y mantenimiento de plataforma web informativa,
@@ -596,25 +635,37 @@
                 digital para clientes.
               </p>
 
+              <ul class="exp-logros">
+                <li><i class="fa-solid fa-check"></i> Diseño responsivo enfocado en pedidos y atención rápida al cliente.</li>
+                <li><i class="fa-solid fa-check"></i> Organización de catálogo digital e integración con base de datos.</li>
+              </ul>
+
               <div class="exp-inferior">
-                <span class="exp-chip chip-turquesa">Foco en aprendizaje</span>
-                <span class="exp-subetiqueta">Experiencia formativa</span>
+                <span class="exp-tech">HTML5</span>
+                <span class="exp-tech">CSS3</span>
+                <span class="exp-tech">JavaScript</span>
+                <span class="exp-tech">MySQL</span>
               </div>
             </div>
           </article>
 
-          <article class="exp-tarjeta">
+          <article class="exp-tarjeta wow animate__fadeInUp" data-wow-delay="0.1s">
             <figure class="exp-img">
               <img src="img/experiencia/imss.png" alt="Soporte Técnico y Desarrollador en IMSS">
             </figure>
 
             <div class="exp-contenido">
               <div class="exp-superior">
-                <span class="exp-badge exp-badge-turquesa">Soporte técnico</span>
-                <span class="exp-subetiqueta">Impacto institucional</span>
+                <div class="exp-superior-izq">
+                  <span class="exp-badge exp-badge-turquesa">Soporte técnico</span>
+                  <span class="exp-subetiqueta">Sector institucional</span>
+                </div>
+                <span class="exp-periodo">
+                  <i class="fa-solid fa-calendar-days"></i> 2025 - Presente
+                </span>
               </div>
 
-              <h3>Soporte Técnico y Desarrollador - <span>IMSS</span></h3>
+              <h3>Soporte Técnico y Desarrollador – <span>IMSS</span></h3>
 
               <p class="exp-descripcion">
                 Encargado del soporte técnico de equipos y sistemas, además del
@@ -622,68 +673,85 @@
                 institucional.
               </p>
 
+              <ul class="exp-logros">
+                <li><i class="fa-solid fa-check"></i> Mantenimiento preventivo y correctivo de equipos y redes locales.</li>
+                <li><i class="fa-solid fa-check"></i> Creación de herramientas web internas para agilizar procesos administrativos.</li>
+              </ul>
+
               <div class="exp-inferior">
-                <span class="exp-chip chip-amarillo">Impacto institucional</span>
-                <span class="exp-subetiqueta">Soporte y desarrollo</span>
+                <span class="exp-tech">Soporte TI</span>
+                <span class="exp-tech">PHP</span>
+                <span class="exp-tech">Sistemas Web</span>
+                <span class="exp-tech">Bases de Datos</span>
               </div>
             </div>
           </article>
         </div>
 
         <!-- Resumen de impacto -->
-        <div class="exp-resumen">
-          <div class="exp-resumen-intro">
-            <h3>Resumen de impacto</h3>
-            <p>
-              Un perfil con experiencia dual: desarrollo de soluciones digitales
-              y soporte técnico orientado a resultados.
-            </p>
+        <div class="exp-resumen wow animate__fadeInUp">
+          <div class="exp-resumen-top">
+            <div class="exp-resumen-intro">
+              <h3>Resumen de impacto</h3>
+              <p>
+                Un perfil con experiencia dual: desarrollo de soluciones
+                digitales y soporte técnico orientado a resultados.
+              </p>
+            </div>
+
+            <div class="exp-nota">
+              <span class="exp-nota-icono">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </span>
+              <p>
+                Experiencia enfocada en resolver problemas reales, construir
+                herramientas prácticas y acompañar a equipos de trabajo.
+              </p>
+            </div>
           </div>
 
-          <div class="exp-metrica">
-            <span class="circulo-icono icono-turquesa">
-              <i class="fa-solid fa-code"></i>
-            </span>
-            <h4>Proyectos realizados</h4>
-            <p class="metrica-valor">+ 3</p>
-            <p class="metrica-texto">
-              Sitios web, herramientas internas y mejoras en sistemas
-            </p>
-          </div>
+          <div class="exp-metricas-grid">
+            <div class="exp-metrica">
+              <div class="exp-metrica-top">
+                <span class="exp-metrica-icono">
+                  <i class="fa-solid fa-code"></i>
+                </span>
+                <p class="metrica-valor">+3</p>
+              </div>
+              <h4>Proyectos realizados</h4>
+              <p class="metrica-texto">
+                Sitios web, herramientas internas y mejoras continuas en
+                sistemas.
+              </p>
+            </div>
 
-          <div class="exp-metrica">
-            <span class="circulo-icono icono-turquesa">
-              <i class="fa-solid fa-users"></i>
-            </span>
-            <h4>Trabajo en equipo</h4>
-            <p class="metrica-valor">100%</p>
-            <p class="metrica-texto">
-              Colaboración con personal administrativo, técnico y usuarios
-              finales.
-            </p>
-          </div>
+            <div class="exp-metrica">
+              <div class="exp-metrica-top">
+                <span class="exp-metrica-icono">
+                  <i class="fa-solid fa-users"></i>
+                </span>
+                <p class="metrica-valor">100%</p>
+              </div>
+              <h4>Trabajo en equipo</h4>
+              <p class="metrica-texto">
+                Colaboración directa con personal administrativo, técnico y
+                usuarios finales.
+              </p>
+            </div>
 
-          <div class="exp-metrica">
-            <span class="circulo-icono icono-turquesa">
-              <i class="fa-solid fa-forward"></i>
-            </span>
-            <h4>Aprendizaje Continuo</h4>
-            <p class="metrica-valor">∞</p>
-            <p class="metrica-texto">
-              Adquisición constante de nuevas herramientas, buenas prácticas y
-              soluciones.
-            </p>
-          </div>
-
-          <div class="exp-nota">
-            <span class="exp-nota-icono">
-              <i class="fa-solid fa-wand-magic-sparkles"></i>
-            </span>
-            <p>
-              Una experiencia laboral pensada para resolver problemas, construir
-              soluciones digitales y acompañar a equipos con un enfoque práctico
-              y minimalista.
-            </p>
+            <div class="exp-metrica">
+              <div class="exp-metrica-top">
+                <span class="exp-metrica-icono">
+                  <i class="fa-solid fa-forward"></i>
+                </span>
+                <p class="metrica-valor">∞</p>
+              </div>
+              <h4>Aprendizaje continuo</h4>
+              <p class="metrica-texto">
+                Adquisición constante de nuevas herramientas, buenas prácticas y
+                soluciones.
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -702,24 +770,38 @@
       </div>
 
       <div class="ancho margen">
-        <p class="hab-intro">
-          Estas son las tecnologías y herramientas con las que trabajo
-          actualmente y en las que me he especializado, siempre con la meta de
-          seguir aprendiendo y mejorar cada día.
-        </p>
+        <div class="hab-superior-fila">
+          <p class="hab-intro">
+            Estas son las tecnologías y herramientas con las que trabajo
+            actualmente y en las que me he especializado, siempre con la meta de
+            seguir aprendiendo y mejorar cada día.
+          </p>
+
+          <!-- Filtros de categorías de habilidades -->
+          <div class="hab-filtros">
+            <button class="hab-filtro activo" type="button" data-hab="todas">Todas</button>
+            <button class="hab-filtro" type="button" data-hab="lenguajes">Lenguajes</button>
+            <button class="hab-filtro" type="button" data-hab="frameworks">Frameworks</button>
+            <button class="hab-filtro" type="button" data-hab="herramientas">Herramientas</button>
+            <button class="hab-filtro" type="button" data-hab="blandas">Blandas</button>
+          </div>
+        </div>
 
         <!-- Cuadrícula 2x2 de categorías de habilidades -->
-        <div class="hab-grid">
+        <div class="hab-grid wow animate__fadeInUp" id="hab_grid">
           <!-- Tarjeta 1: Lenguajes de programación -->
-          <article class="hab-tarjeta">
+          <article class="hab-tarjeta" data-hab="lenguajes">
             <div class="hab-encabezado">
-              <span class="hab-icono-cat">
-                <i class="fa-solid fa-code"></i>
-              </span>
-              <div>
-                <h3>Lenguajes de programación</h3>
-                <p>Lógica, estructura y desarrollo de soluciones</p>
+              <div class="hab-encabezado-izq">
+                <span class="hab-icono-cat">
+                  <i class="fa-solid fa-code"></i>
+                </span>
+                <div>
+                  <h3>Lenguajes de programación</h3>
+                  <p>Lógica, estructura y desarrollo de soluciones</p>
+                </div>
               </div>
+              <span class="hab-contador">08</span>
             </div>
 
             <div class="hab-lenguajes">
@@ -846,15 +928,18 @@
           </article>
 
           <!-- Tarjeta 2: Frameworks y Librerías -->
-          <article class="hab-tarjeta">
+          <article class="hab-tarjeta" data-hab="frameworks">
             <div class="hab-encabezado">
-              <span class="hab-icono-cat">
-                <i class="fa-solid fa-cubes"></i>
-              </span>
-              <div>
-                <h3>Frameworks y Librerías</h3>
-                <p>Herramientas que potencian mi desarrollo</p>
+              <div class="hab-encabezado-izq">
+                <span class="hab-icono-cat">
+                  <i class="fa-solid fa-cubes"></i>
+                </span>
+                <div>
+                  <h3>Frameworks y Librerías</h3>
+                  <p>Herramientas que potencian mi desarrollo</p>
+                </div>
               </div>
+              <span class="hab-contador">06</span>
             </div>
 
             <div class="hab-frameworks">
@@ -921,15 +1006,18 @@
           </article>
 
           <!-- Tarjeta 3: Herramientas y Entornos -->
-          <article class="hab-tarjeta">
+          <article class="hab-tarjeta" data-hab="herramientas">
             <div class="hab-encabezado">
-              <span class="hab-icono-cat">
-                <i class="fa-solid fa-gears"></i>
-              </span>
-              <div>
-                <h3>Herramientas y Entornos</h3>
-                <p>Mi espacio de trabajo y productividad</p>
+              <div class="hab-encabezado-izq">
+                <span class="hab-icono-cat">
+                  <i class="fa-solid fa-gears"></i>
+                </span>
+                <div>
+                  <h3>Herramientas y Entornos</h3>
+                  <p>Mi espacio de trabajo y productividad</p>
+                </div>
               </div>
+              <span class="hab-contador">08</span>
             </div>
 
             <div class="hab-herramientas">
@@ -1000,15 +1088,18 @@
           </article>
 
           <!-- Tarjeta 4: Habilidades Blandas -->
-          <article class="hab-tarjeta">
+          <article class="hab-tarjeta" data-hab="blandas">
             <div class="hab-encabezado">
-              <span class="hab-icono-cat">
-                <i class="fa-solid fa-users"></i>
-              </span>
-              <div>
-                <h3>Habilidades Blandas</h3>
-                <p>Lo que también me define</p>
+              <div class="hab-encabezado-izq">
+                <span class="hab-icono-cat">
+                  <i class="fa-solid fa-users"></i>
+                </span>
+                <div>
+                  <h3>Habilidades Blandas</h3>
+                  <p>Lo que también me define</p>
+                </div>
               </div>
+              <span class="hab-contador">06</span>
             </div>
 
             <div class="hab-blandas">
@@ -1088,7 +1179,7 @@
           </span>
         </div>
 
-        <div class="ancho margen proy-hero">
+        <div class="ancho margen proy-hero wow animate__fadeInUp">
           <div class="proy-hero-texto">
             <h3>Ideas que se convierten <span>en soluciones reales.</span></h3>
             <p class="texto-seccion">
@@ -1137,31 +1228,23 @@
         </div>
       </div>
 
-      <!-- Parte inferior gris claro: tarjetas de proyectos -->
+      <!-- Parte inferior gris claro: slider destacado + galería filtrable -->
       <div class="proy-fondo-tarjetas">
         <div class="ancho margen">
-          <!-- Filtros interactivos de proyectos -->
-          <div class="proy-filtros">
-            <button class="proy-filtro activo" type="button" data-filtro="todos">Todos</button>
-            <button class="proy-filtro" type="button" data-filtro="pwa">PWA</button>
-            <button class="proy-filtro" type="button" data-filtro="web">Web App</button>
-            <button class="proy-filtro" type="button" data-filtro="frontend">Frontend</button>
-          </div>
-
-          <!-- Fila superior: proyecto destacado + tarjeta lateral -->
-          <div class="proy-fila-superior">
-            <article class="proy-destacada proy-item" data-categoria="pwa">
-              <figure class="proy-destacada-img">
-                <img src="img/proyectos/puritronic-pwa.png" alt="Purificadora Puritronic Hocabá PWA">
-              </figure>
-
-              <div class="proy-destacada-info">
+          <!-- Slider interactivo de proyectos destacados -->
+          <div class="proy-slider-caja wow animate__fadeInUp" id="proy_slider">
+            <div class="proy-slide activo">
+              <div class="slide-info">
+                <div class="slide-etiquetas">
+                  <span class="slide-badge-destacado">Proyecto destacado</span>
+                  <span class="slide-fecha">2026 - 2027 · En desarrollo</span>
+                </div>
                 <h4>Purificadora Puritronic Hocabá (PWA)</h4>
-                <p class="proy-destacada-desc">
-                  Sistema web progresivo para la gestión de pedidos, inventario
-                  y control financiero de una purificadora de agua.
+                <p class="slide-desc">
+                  Sistema web progresivo para la gestión integral de pedidos,
+                  control de inventario y flujo financiero de una purificadora
+                  de agua, con capacidad de operación offline.
                 </p>
-
                 <div class="proy-tags-oscuras">
                   <span>Laravel</span>
                   <span>PWA</span>
@@ -1169,26 +1252,230 @@
                   <span>Bootstrap</span>
                   <span>Offline</span>
                 </div>
+                <div class="slide-botones">
+                  <a class="boton boton-principal proy-btn-ir" href="#" data-titulo="Purificadora Puritronic Hocabá (PWA)" data-desc="Sistema web progresivo para la gestión de pedidos, inventario y control financiero de una purificadora de agua con soporte offline." data-img="img/proyectos/puritronic-pwa.png" data-fecha="2026 - 2027 | En desarrollo">
+                    <span>Ver detalles</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <a class="boton boton-secundario" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="slide-media">
+                <img src="img/proyectos/puritronic-pwa.png" alt="Purificadora Puritronic Hocabá PWA">
+              </figure>
+            </div>
 
-                <p class="proy-fecha-oscura">
-                  <i class="fa-solid fa-calendar-days"></i>
-                  2026 - 2027 | En desarrollo
+            <div class="proy-slide">
+              <div class="slide-info">
+                <div class="slide-etiquetas">
+                  <span class="slide-badge-destacado">Web App</span>
+                  <span class="slide-fecha">2024 · Completado</span>
+                </div>
+                <h4>Sistema de Inventario Temozón</h4>
+                <p class="slide-desc">
+                  Aplicación web para el control de productos, stock en tiempo
+                  real, alertas automáticas de caducidad y escaneo de códigos
+                  de barras.
                 </p>
+                <div class="proy-tags-oscuras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="slide-botones">
+                  <a class="boton boton-principal proy-btn-ir" href="#" data-titulo="Sistema de Inventario Temozón" data-desc="Aplicación web para el control de productos, stock, alertas de caducidad y códigos de barras desarrollada con PHP y MySQL." data-img="img/proyectos/inventario-temozon.png" data-fecha="2024 | Completado">
+                    <span>Ver detalles</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <a class="boton boton-secundario" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="slide-media">
+                <img src="img/proyectos/inventario-temozon.png" alt="Sistema de Inventario Temozón">
+              </figure>
+            </div>
+
+            <div class="proy-slide">
+              <div class="slide-info">
+                <div class="slide-etiquetas">
+                  <span class="slide-badge-destacado">E-commerce</span>
+                  <span class="slide-fecha">2024 · Completado</span>
+                </div>
+                <h4>Mayakab – Tienda Artesanal</h4>
+                <p class="slide-desc">
+                  Prototipo de tienda en línea diseñada para artesanos locales,
+                  con catálogo visual, carrito de compras y panel de gestión de
+                  productos.
+                </p>
+                <div class="proy-tags-oscuras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="slide-botones">
+                  <a class="boton boton-principal proy-btn-ir" href="#" data-titulo="Mayakab – Tienda Artesanal" data-desc="Prototipo de tienda en línea para artesanías con carrito de compras y gestión de productos." data-img="img/proyectos/mayakab-tienda.png" data-fecha="2024 | Completado">
+                    <span>Ver detalles</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <a class="boton boton-secundario" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="slide-media">
+                <img src="img/proyectos/mayakab-tienda.png" alt="Mayakab Tienda Artesanal">
+              </figure>
+            </div>
+
+            <div class="proy-slide">
+              <div class="slide-info">
+                <div class="slide-etiquetas">
+                  <span class="slide-badge-destacado">Web App</span>
+                  <span class="slide-fecha">2025 · Completado</span>
+                </div>
+                <h4>Sistema de Gestión de Pedidos</h4>
+                <p class="slide-desc">
+                  Plataforma administrativa para registrar pedidos, gestionar
+                  clientes y generar reportes claros de ventas diarias y
+                  mensuales.
+                </p>
+                <div class="proy-tags-oscuras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="slide-botones">
+                  <a class="boton boton-principal proy-btn-ir" href="#" data-titulo="Sistema de Gestión de Pedidos" data-desc="Aplicación web para la administración de pedidos, clientes y reportes de ventas." data-img="img/proyectos/gestion-pedidos.png" data-fecha="2025 | Completado">
+                    <span>Ver detalles</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <a class="boton boton-secundario" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="slide-media">
+                <img src="img/proyectos/gestion-pedidos.png" alt="Sistema de Gestión de Pedidos">
+              </figure>
+            </div>
+
+            <div class="proy-slide">
+              <div class="slide-info">
+                <div class="slide-etiquetas">
+                  <span class="slide-badge-destacado">Frontend</span>
+                  <span class="slide-fecha">2026 · En desarrollo</span>
+                </div>
+                <h4>Portafolio Personal</h4>
+                <p class="slide-desc">
+                  Sitio web personal y profesional enfocado en diseño UI/UX
+                  minimalista, arquitectura responsiva y rendimiento frontend.
+                </p>
+                <div class="proy-tags-oscuras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>jQuery</span>
+                </div>
+                <div class="slide-botones">
+                  <a class="boton boton-principal proy-btn-ir" href="#" data-titulo="Portafolio Personal" data-desc="Sitio web personal y profesional enfocado en diseño UI/UX limpio, responsivo y rendimiento frontend." data-img="img/proyectos/portafolio-personal.png" data-fecha="2026 | En desarrollo">
+                    <span>Ver detalles</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                  <a class="boton boton-secundario" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+              <figure class="slide-media">
+                <img src="img/proyectos/portafolio-personal.png" alt="Portafolio Personal">
+              </figure>
+            </div>
+
+            <!-- Controles del slider -->
+            <div class="slider-controles">
+              <div class="slider-puntos">
+                <button class="slider-dot activo" type="button" data-slide="0"></button>
+                <button class="slider-dot" type="button" data-slide="1"></button>
+                <button class="slider-dot" type="button" data-slide="2"></button>
+                <button class="slider-dot" type="button" data-slide="3"></button>
+                <button class="slider-dot" type="button" data-slide="4"></button>
               </div>
 
-              <a class="proy-btn-ir" href="#" data-titulo="Purificadora Puritronic Hocabá (PWA)" data-desc="Sistema web progresivo para la gestión de pedidos, inventario y control financiero de una purificadora de agua con soporte offline." data-img="img/proyectos/puritronic-pwa.png" data-fecha="2026 - 2027 | En desarrollo">
-                <i class="fa-solid fa-angle-right"></i>
-              </a>
+              <div class="slider-flechas">
+                <span class="slider-contador" id="slider_contador">01 / 05</span>
+                <button class="slider-btn" id="slider_prev" type="button">
+                  <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <button class="slider-btn" id="slider_next" type="button">
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Encabezado y filtros de la galería completa -->
+          <div class="proy-galeria-header">
+            <h4>Explorar todos los proyectos</h4>
+            <div class="proy-filtros">
+              <button class="proy-filtro activo" type="button" data-filtro="todos">Todos</button>
+              <button class="proy-filtro" type="button" data-filtro="pwa">PWA</button>
+              <button class="proy-filtro" type="button" data-filtro="web">Web App</button>
+              <button class="proy-filtro" type="button" data-filtro="frontend">Frontend</button>
+            </div>
+          </div>
+
+          <!-- Galería uniforme de tarjetas -->
+          <div class="proy-galeria wow animate__fadeInUp">
+            <article class="proy-tarjeta proy-item" data-categoria="pwa">
+              <div class="proy-card-media">
+                <span class="proy-card-estado estado-proceso">En desarrollo</span>
+                <figure class="proy-card-img">
+                  <img src="img/proyectos/puritronic-pwa.png" alt="Purificadora Puritronic Hocabá PWA">
+                </figure>
+              </div>
+
+              <div class="proy-card-cuerpo">
+                <h4>Purificadora Puritronic (PWA)</h4>
+                <p class="proy-card-desc">
+                  Sistema web progresivo para gestión de pedidos, inventario y
+                  control financiero con soporte offline.
+                </p>
+                <div class="proy-tags-claras">
+                  <span>Laravel</span>
+                  <span>PWA</span>
+                  <span>MySQL</span>
+                  <span>Bootstrap</span>
+                </div>
+                <div class="proy-card-pie">
+                  <span class="proy-fecha-clara"><i class="fa-solid fa-calendar-days"></i> 2026 - 2027</span>
+                  <a class="proy-card-link proy-btn-ir" href="#" data-titulo="Purificadora Puritronic Hocabá (PWA)" data-desc="Sistema web progresivo para la gestión de pedidos, inventario y control financiero de una purificadora de agua con soporte offline." data-img="img/proyectos/puritronic-pwa.png" data-fecha="2026 - 2027 | En desarrollo">
+                    Ver más <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
             </article>
 
             <article class="proy-tarjeta proy-item" data-categoria="web">
               <div class="proy-card-media">
+                <span class="proy-card-estado estado-listo">Completado</span>
                 <figure class="proy-card-img">
                   <img src="img/proyectos/inventario-temozon.png" alt="Sistema de Inventario Temozón">
                 </figure>
-                <a class="proy-btn-ir" href="#" data-titulo="Sistema de Inventario Temozón" data-desc="Aplicación web para el control de productos, stock, alertas de caducidad y códigos de barras desarrollada con PHP y MySQL." data-img="img/proyectos/inventario-temozon.png" data-fecha="2024 | Completado">
-                  <i class="fa-solid fa-angle-right"></i>
-                </a>
               </div>
 
               <div class="proy-card-cuerpo">
@@ -1204,120 +1491,287 @@
                   <span>PHP</span>
                   <span>MySQL</span>
                 </div>
-                <p class="proy-fecha-clara">
-                  <i class="fa-solid fa-calendar-days"></i>
-                  2024 | Completado
-                </p>
+                <div class="proy-card-pie">
+                  <span class="proy-fecha-clara"><i class="fa-solid fa-calendar-days"></i> 2024</span>
+                  <a class="proy-card-link proy-btn-ir" href="#" data-titulo="Sistema de Inventario Temozón" data-desc="Aplicación web para el control de productos, stock, alertas de caducidad y códigos de barras desarrollada con PHP y MySQL." data-img="img/proyectos/inventario-temozon.png" data-fecha="2024 | Completado">
+                    Ver más <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
               </div>
             </article>
-          </div>
 
-          <!-- Fila inferior: 3 proyectos con flechas laterales -->
-          <div class="proy-carrusel-fila">
-            <button class="proy-flecha" type="button">
-              <i class="fa-solid fa-angle-left"></i>
-            </button>
+            <article class="proy-tarjeta proy-item" data-categoria="web">
+              <div class="proy-card-media">
+                <span class="proy-card-estado estado-listo">Completado</span>
+                <figure class="proy-card-img">
+                  <img src="img/proyectos/mayakab-tienda.png" alt="Mayakab Tienda Artesanal">
+                </figure>
+              </div>
 
-            <div class="proy-fila-inferior">
-              <article class="proy-tarjeta proy-item" data-categoria="web">
-                <div class="proy-card-media">
-                  <figure class="proy-card-img">
-                    <img src="img/proyectos/mayakab-tienda.png" alt="Mayakab Tienda Artesanal">
-                  </figure>
-                  <a class="proy-btn-ir" href="#" data-titulo="Mayakab – Tienda Artesanal" data-desc="Prototipo de tienda en línea para artesanías con carrito de compras y gestión de productos." data-img="img/proyectos/mayakab-tienda.png" data-fecha="2024 | Completado">
-                    <i class="fa-solid fa-angle-right"></i>
+              <div class="proy-card-cuerpo">
+                <h4>Mayakab – Tienda Artesanal</h4>
+                <p class="proy-card-desc">
+                  Prototipo de tienda en línea para artesanías con carrito de
+                  compras y gestión de productos.
+                </p>
+                <div class="proy-tags-claras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="proy-card-pie">
+                  <span class="proy-fecha-clara"><i class="fa-solid fa-calendar-days"></i> 2024</span>
+                  <a class="proy-card-link proy-btn-ir" href="#" data-titulo="Mayakab – Tienda Artesanal" data-desc="Prototipo de tienda en línea para artesanías con carrito de compras y gestión de productos." data-img="img/proyectos/mayakab-tienda.png" data-fecha="2024 | Completado">
+                    Ver más <i class="fa-solid fa-arrow-right"></i>
                   </a>
                 </div>
+              </div>
+            </article>
 
-                <div class="proy-card-cuerpo">
-                  <h4>Mayakab – Tienda Artesanal</h4>
-                  <p class="proy-card-desc">
-                    Prototipo de tienda en línea para artesanías con carrito de
-                    compras y gestión de productos.
-                  </p>
-                  <div class="proy-tags-claras">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>PHP</span>
-                    <span>MySQL</span>
-                  </div>
-                  <p class="proy-fecha-clara">
-                    <i class="fa-solid fa-calendar-days"></i>
-                    2024 | Completado
-                  </p>
+            <article class="proy-tarjeta proy-item" data-categoria="web">
+              <div class="proy-card-media">
+                <span class="proy-card-estado estado-listo">Completado</span>
+                <figure class="proy-card-img">
+                  <img src="img/proyectos/gestion-pedidos.png" alt="Sistema de Gestión de Pedidos">
+                </figure>
+              </div>
+
+              <div class="proy-card-cuerpo">
+                <h4>Sistema de Gestión de Pedidos</h4>
+                <p class="proy-card-desc">
+                  Aplicación web para la administración de pedidos, clientes y
+                  reportes de ventas.
+                </p>
+                <div class="proy-tags-claras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
                 </div>
-              </article>
-
-              <article class="proy-tarjeta proy-item" data-categoria="web">
-                <div class="proy-card-media">
-                  <figure class="proy-card-img">
-                    <img src="img/proyectos/gestion-pedidos.png" alt="Sistema de Gestión de Pedidos">
-                  </figure>
-                  <a class="proy-btn-ir" href="#" data-titulo="Sistema de Gestión de Pedidos" data-desc="Aplicación web para la administración de pedidos, clientes y reportes de ventas." data-img="img/proyectos/gestion-pedidos.png" data-fecha="2025 | Completado">
-                    <i class="fa-solid fa-angle-right"></i>
+                <div class="proy-card-pie">
+                  <span class="proy-fecha-clara"><i class="fa-solid fa-calendar-days"></i> 2025</span>
+                  <a class="proy-card-link proy-btn-ir" href="#" data-titulo="Sistema de Gestión de Pedidos" data-desc="Aplicación web para la administración de pedidos, clientes y reportes de ventas." data-img="img/proyectos/gestion-pedidos.png" data-fecha="2025 | Completado">
+                    Ver más <i class="fa-solid fa-arrow-right"></i>
                   </a>
                 </div>
+              </div>
+            </article>
 
-                <div class="proy-card-cuerpo">
-                  <h4>Sistema de Gestión de Pedidos</h4>
-                  <p class="proy-card-desc">
-                    Aplicación web para la administración de pedidos, clientes y
-                    reportes de ventas.
-                  </p>
-                  <div class="proy-tags-claras">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>PHP</span>
-                    <span>MySQL</span>
-                  </div>
-                  <p class="proy-fecha-clara">
-                    <i class="fa-solid fa-calendar-days"></i>
-                    2025 | Completado
-                  </p>
+            <article class="proy-tarjeta proy-item" data-categoria="frontend">
+              <div class="proy-card-media">
+                <span class="proy-card-estado estado-proceso">En desarrollo</span>
+                <figure class="proy-card-img">
+                  <img src="img/proyectos/portafolio-personal.png" alt="Portafolio Personal">
+                </figure>
+              </div>
+
+              <div class="proy-card-cuerpo">
+                <h4>Portafolio Personal</h4>
+                <p class="proy-card-desc">
+                  Sitio web personal y profesional enfocado en diseño UI/UX
+                  minimalista y desarrollo frontend.
+                </p>
+                <div class="proy-tags-claras">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>jQuery</span>
                 </div>
-              </article>
-
-              <article class="proy-tarjeta proy-item" data-categoria="frontend">
-                <div class="proy-card-media">
-                  <figure class="proy-card-img">
-                    <img src="img/proyectos/portafolio-personal.png" alt="Portafolio Personal">
-                  </figure>
-                  <a class="proy-btn-ir" href="#" data-titulo="Portafolio Personal" data-desc="Sitio web personal y profesional enfocado en diseño UI/UX limpio, responsivo y rendimiento frontend." data-img="img/proyectos/portafolio-personal.png" data-fecha="2026 | En desarrollo">
-                    <i class="fa-solid fa-angle-right"></i>
+                <div class="proy-card-pie">
+                  <span class="proy-fecha-clara"><i class="fa-solid fa-calendar-days"></i> 2026</span>
+                  <a class="proy-card-link proy-btn-ir" href="#" data-titulo="Portafolio Personal" data-desc="Sitio web personal y profesional enfocado en diseño UI/UX limpio, responsivo y rendimiento frontend." data-img="img/proyectos/portafolio-personal.png" data-fecha="2026 | En desarrollo">
+                    Ver más <i class="fa-solid fa-arrow-right"></i>
                   </a>
                 </div>
-
-                <div class="proy-card-cuerpo">
-                  <h4>Portafolio Personal</h4>
-                  <p class="proy-card-desc">
-                    Sitio web personal y profesional como desarrollador
-                    frontend.
-                  </p>
-                  <div class="proy-tags-claras">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Tailwind</span>
-                  </div>
-                  <p class="proy-fecha-clara">
-                    <i class="fa-solid fa-calendar-days"></i>
-                    2026 | En desarrollo
-                  </p>
-                </div>
-              </article>
-            </div>
-
-            <button class="proy-flecha" type="button">
-              <i class="fa-solid fa-angle-right"></i>
-            </button>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Sección 7: Contacto -->
+    <!-- Sección 7: Servicios -->
+    <section class="seccion-servicios" id="servicios">
+      <div class="etiqueta-derecha-fila">
+        <div class="etiqueta-servicios">
+          <span class="etiqueta-icono-servicios">
+            <i class="fa-solid fa-layer-group"></i>
+          </span>
+          <h2>SERVICIOS</h2>
+        </div>
+      </div>
+
+      <div class="ancho margen">
+        <div class="serv-encabezado wow animate__fadeInUp">
+          <div>
+            <div class="subtitulo-fila">
+              <span class="linea-turquesa"></span>
+              <p class="serv-subtitulo">¿EN QUÉ PUEDO AYUDARTE?</p>
+            </div>
+            <h3 class="serv-titulo">Soluciones digitales <span>para tu negocio</span></h3>
+          </div>
+          <p class="serv-intro">
+            Desarrollo soluciones prácticas, rápidas y escalables pensadas para
+            negocios, emprendimientos y equipos que buscan resultados reales.
+          </p>
+        </div>
+
+        <div class="serv-grid">
+          <article class="serv-tarjeta wow animate__fadeInUp">
+            <span class="serv-icono icono-azul">
+              <i class="fa-solid fa-laptop-code"></i>
+            </span>
+            <h4>Sitios Web y Landing Pages</h4>
+            <p class="serv-desc">
+              Páginas web modernas, veloces y adaptadas a celular diseñadas para
+              presentar tu marca y convertir visitantes en clientes.
+            </p>
+            <ul class="serv-lista">
+              <li><i class="fa-solid fa-check"></i> Diseño UI/UX limpio y responsivo</li>
+              <li><i class="fa-solid fa-check"></i> Optimización de velocidad y SEO básico</li>
+              <li><i class="fa-solid fa-check"></i> Integración con WhatsApp y formularios</li>
+            </ul>
+            <a class="serv-cta" href="#contacto">
+              <span>Solicitar cotización</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="serv-tarjeta serv-destacada wow animate__fadeInUp" data-wow-delay="0.1s">
+            <span class="serv-badge">Más solicitado</span>
+            <span class="serv-icono icono-turquesa">
+              <i class="fa-solid fa-database"></i>
+            </span>
+            <h4>Sistemas Web a Medida</h4>
+            <p class="serv-desc">
+              Aplicaciones web y PWAs completas para automatizar inventarios,
+              pedidos, reportes y control administrativo de tu empresa.
+            </p>
+            <ul class="serv-lista">
+              <li><i class="fa-solid fa-check"></i> Backend seguro con Laravel / PHP y MySQL</li>
+              <li><i class="fa-solid fa-check"></i> Paneles de control y alertas automáticas</li>
+              <li><i class="fa-solid fa-check"></i> Soporte offline y acceso multi-dispositivo</li>
+            </ul>
+            <a class="serv-cta" href="#contacto">
+              <span>Cotizar sistema</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="serv-tarjeta wow animate__fadeInUp" data-wow-delay="0.2s">
+            <span class="serv-icono icono-azul">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </span>
+            <h4>Soporte TI y Optimización</h4>
+            <p class="serv-desc">
+              Mantenimiento de plataformas existentes, mejora de interfaces,
+              gestión de bases de datos y soporte técnico confiable.
+            </p>
+            <ul class="serv-lista">
+              <li><i class="fa-solid fa-check"></i> Rediseño y modernización de sitios web</li>
+              <li><i class="fa-solid fa-check"></i> Corrección de errores y respaldo de datos</li>
+              <li><i class="fa-solid fa-check"></i> Acompañamiento técnico continuo</li>
+            </ul>
+            <a class="serv-cta" href="#contacto">
+              <span>Consultar soporte</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 8: Testimonios -->
+    <section class="seccion-testimonios" id="testimonios">
+      <div class="ancho margen">
+        <div class="bloque-encabezado wow animate__fadeInUp">
+          <div>
+            <div class="subtitulo-fila">
+              <span class="linea-azul"></span>
+              <p class="subtitulo-seccion">REFERENCIAS</p>
+            </div>
+            <h3 class="titulo-seccion">Lo que dicen <span>de mi trabajo</span></h3>
+          </div>
+          <p class="texto-seccion bloque-encabezado-desc">
+            Comentarios de personas y equipos con los que he colaborado en
+            proyectos de desarrollo web, sistemas internos y soporte técnico.
+          </p>
+        </div>
+
+        <div class="test-grid">
+          <article class="test-tarjeta wow animate__fadeInUp">
+            <div class="test-estrellas">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-cita">
+              "Rodrigo entendió desde el inicio cómo operaba nuestro negocio. La
+              plataforma para pedidos e inventario nos ahorró tiempo diario y es
+              muy fácil de usar desde el celular."
+            </p>
+            <div class="test-autor">
+              <span class="test-avatar icono-turquesa">PA</span>
+              <div>
+                <strong>Administración Puritronic</strong>
+                <span>Cliente · Sector Comercial</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-tarjeta wow animate__fadeInUp" data-wow-delay="0.1s">
+            <div class="test-estrellas">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-cita">
+              "Destaca por su responsabilidad y rapidez para resolver problemas
+              técnicos. Además aportó herramientas web internas muy ordenadas
+              para el seguimiento administrativo."
+            </p>
+            <div class="test-autor">
+              <span class="test-avatar icono-azul">CI</span>
+              <div>
+                <strong>Coordinación de Sistemas</strong>
+                <span>Colaboración · Sector Salud</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-tarjeta wow animate__fadeInUp" data-wow-delay="0.2s">
+            <div class="test-estrellas">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="test-cita">
+              "Combina muy bien la lógica de bases de datos con el cuidado
+              visual del frontend. Siempre propone mejoras claras y entrega a
+              tiempo."
+            </p>
+            <div class="test-autor">
+              <span class="test-avatar icono-turquesa">IT</span>
+              <div>
+                <strong>Equipo de Desarrollo</strong>
+                <span>Proyectos · Ingeniería en Sistemas</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección 9: Contacto -->
     <section class="seccion-contacto" id="contacto">
       <!-- Etiqueta superior izquierda -->
       <div class="etiqueta-contacto">
@@ -1327,8 +1781,8 @@
         </span>
       </div>
 
-      <div class="ancho margen contacto-contenido">
-        <!-- Columna izquierda: texto de invitación -->
+      <div class="ancho margen contacto-contenido wow animate__fadeInUp">
+        <!-- Columna izquierda: texto de invitación, datos y foto -->
         <div class="contacto-texto">
           <div class="subtitulo-fila">
             <span class="linea-blanca"></span>
@@ -1343,24 +1797,29 @@
           </p>
 
           <div class="contacto-directo">
-            <a class="contacto-pill" href="mailto:chirodrigo497@gmail.com">
-              <i class="fa-solid fa-envelope"></i>
-              <span>chirodrigo497@gmail.com</span>
+            <a class="contacto-pill" href="https://wa.me/529995430285?text=Hola%20Rodrigo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer">
+              <span class="contacto-pill-icono"><i class="fa-brands fa-whatsapp"></i></span>
+              <div>
+                <strong>WhatsApp directo</strong>
+                <span>+52 999 543 0285</span>
+              </div>
             </a>
-            <div class="contacto-pill">
-              <i class="fa-solid fa-location-dot"></i>
-              <span>Hocabá, Yucatán, México</span>
-            </div>
-          </div>
 
-          <div class="contacto-nota">
-            <div class="subtitulo-fila">
-              <span class="linea-blanca"></span>
-              <p class="contacto-gracias">¡Gracias por visitar mi portafolio!</p>
+            <a class="contacto-pill" href="mailto:chirodrigo497@gmail.com">
+              <span class="contacto-pill-icono"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <strong>Correo electrónico</strong>
+                <span>chirodrigo497@gmail.com</span>
+              </div>
+            </a>
+
+            <div class="contacto-pill">
+              <span class="contacto-pill-icono"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <strong>Ubicación</strong>
+                <span>Hocabá, Yucatán, México</span>
+              </div>
             </div>
-            <p class="contacto-desc">
-              Si tienes alguna pregunta o propuesta, no dudes en escribirme.
-            </p>
           </div>
         </div>
 
@@ -1368,30 +1827,33 @@
         <div class="contacto-formulario-caja">
           <h3>Envíame un mensaje</h3>
           <p class="contacto-form-sub">
-            Complete el formulario y le responderé lo antes posible.
+            Completa el formulario y te responderé lo antes posible.
           </p>
 
-          <form class="contacto-form" action="#" method="post">
+          <form class="contacto-form" action="https://formsubmit.co/chirodrigo497@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Nuevo mensaje desde tu portafolio web">
+            <input type="hidden" name="_captcha" value="false">
+
             <div class="contacto-fila-doble">
               <div class="campo-grupo">
                 <label for="nombre-contacto">Nombre completo</label>
-                <input id="nombre-contacto" type="text" placeholder="Tu nombre" required>
+                <input id="nombre-contacto" name="nombre" type="text" placeholder="Tu nombre" required>
               </div>
 
               <div class="campo-grupo">
                 <label for="correo-contacto">Correo electrónico</label>
-                <input id="correo-contacto" type="email" placeholder="tu@email.com" required>
+                <input id="correo-contacto" name="email" type="email" placeholder="tu@email.com" required>
               </div>
             </div>
 
             <div class="campo-grupo">
               <label for="asunto-contacto">Asunto</label>
-              <input id="asunto-contacto" type="text" placeholder="Asunto del mensaje" required>
+              <input id="asunto-contacto" name="asunto" type="text" placeholder="Ej. Desarrollo de sitio web" required>
             </div>
 
             <div class="campo-grupo">
               <label for="mensaje-contacto">Mensaje</label>
-              <textarea id="mensaje-contacto" rows="4" placeholder="Escribe un mensaje aquí" required></textarea>
+              <textarea id="mensaje-contacto" name="mensaje" rows="5" placeholder="Cuéntame brevemente sobre tu proyecto o consulta..." required></textarea>
             </div>
 
             <button class="contacto-btn" type="submit">
@@ -1407,7 +1869,7 @@
         </div>
       </div>
 
-      <!-- Imagen inferior izquierda -->
+      <!-- Imagen inferior izquierda pegada al borde -->
       <figure class="contacto-img">
         <img src="img/contacto/escritorio.png" alt="Laptop, taza de código y planta sobre escritorio">
       </figure>
@@ -1441,6 +1903,8 @@
             <li><a href="#experiencia">Experiencia</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
           </ul>
         </div>
 
@@ -1455,6 +1919,7 @@
             <span>Hocabá, Yucatán, México</span>
           </p>
           <div class="pie-redes">
+            <a href="https://wa.me/529995430285" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
             <a href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
             <a href="https://x.com/RodrigoChi15" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
             <a href="https://www.facebook.com/rodrigoalejando.chicatzim/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
@@ -1470,7 +1935,7 @@
     </div>
   </footer>
 
-  <!-- Modal de vista previa de proyecto -->
+  <!-- Modal de vista previa y caso de estudio de proyecto -->
   <div class="modal-fondo" id="modal_proyecto">
     <div class="modal-caja">
       <button class="modal-cerrar" id="btn_cerrar_modal" type="button">
@@ -1483,29 +1948,104 @@
         <span class="modal-fecha" id="modal_fecha"></span>
         <h3 id="modal_titulo"></h3>
         <p id="modal_desc"></p>
+
+        <div class="modal-caso">
+          <div class="modal-caso-item">
+            <strong><i class="fa-solid fa-bullseye"></i> El reto</strong>
+            <p id="modal_reto"></p>
+          </div>
+          <div class="modal-caso-item">
+            <strong><i class="fa-solid fa-screwdriver-wrench"></i> La solución</strong>
+            <p id="modal_solucion"></p>
+          </div>
+          <div class="modal-caso-item">
+            <strong><i class="fa-solid fa-chart-line"></i> El resultado</strong>
+            <p id="modal_resultado"></p>
+          </div>
+        </div>
+
         <div class="modal-acciones">
           <a class="boton boton-principal centrar" href="https://github.com/King-Cold" target="_blank" rel="noopener noreferrer">
             <i class="fa-brands fa-github"></i>
             Ver en GitHub
+          </a>
+          <a class="boton modal-btn-contacto centrar" href="#contacto" id="btn_modal_contacto">
+            <i class="fa-solid fa-paper-plane"></i>
+            Cotizar proyecto similar
           </a>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- Botón flotante de acceso rápido a WhatsApp -->
+  <a href="https://wa.me/529995430285?text=Hola%20Rodrigo%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener noreferrer" class="btn-whatsapp" id="btn_whatsapp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
   <!-- Botón flotante para volver arriba -->
   <a href="#inicio" class="btn-arriba" id="btn_arriba">
     <i class="fa-solid fa-arrow-up"></i>
   </a>
 
-  <!-- Script para menú móvil, filtros, modal, formulario y scroll -->
+  <!-- Script para WOW.js, menú móvil, filtros, modal, formulario y scroll -->
   <script>
+    new WOW({
+      animateClass: "animate__animated",
+      offset: 80
+    }).init();
+
     $("#btn_menu").click(function () {
       $("#caja_menu").toggleClass("activo");
     });
 
     $("#caja_menu a").click(function () {
       $("#caja_menu").removeClass("activo");
+    });
+
+    $(".hab-filtro").click(function () {
+      let categoria = $(this).data("hab");
+      $(".hab-filtro").removeClass("activo");
+      $(this).addClass("activo");
+
+      if (categoria === "todas") {
+        $("#hab_grid").removeClass("hab-grid-una");
+        $(".hab-tarjeta").show();
+      } else {
+        $("#hab_grid").addClass("hab-grid-una");
+        $(".hab-tarjeta").hide();
+        $('.hab-tarjeta[data-hab="' + categoria + '"]').show();
+      }
+    });
+
+    let slideActual = 0;
+    let totalSlides = $(".proy-slide").length;
+
+    function mostrarSlide(indice) {
+      if (indice >= totalSlides) {
+        slideActual = 0;
+      } else if (indice < 0) {
+        slideActual = totalSlides - 1;
+      } else {
+        slideActual = indice;
+      }
+      $(".proy-slide").removeClass("activo");
+      $(".proy-slide").eq(slideActual).addClass("activo");
+      $(".slider-dot").removeClass("activo");
+      $(".slider-dot").eq(slideActual).addClass("activo");
+      $("#slider_contador").text("0" + (slideActual + 1) + " / 0" + totalSlides);
+    }
+
+    $("#slider_next").click(function () {
+      mostrarSlide(slideActual + 1);
+    });
+
+    $("#slider_prev").click(function () {
+      mostrarSlide(slideActual - 1);
+    });
+
+    $(".slider-dot").click(function () {
+      mostrarSlide($(this).data("slide"));
     });
 
     $(".proy-filtro").click(function () {
@@ -1521,28 +2061,83 @@
       }
     });
 
+    const casosEstudio = {
+      "Purificadora Puritronic Hocabá (PWA)": {
+        reto: "Controlar pedidos, inventario y cortes de caja desde celular incluso en zonas con conexión inestable.",
+        solucion: "Aplicación Web Progresiva (PWA) con Laravel, MySQL, Bootstrap y sincronización offline.",
+        resultado: "Registro más ágil de entregas diarias y visibilidad clara del flujo financiero."
+      },
+      "Sistema de Inventario Temozón": {
+        reto: "Evitar pérdidas por caducidad y agilizar el control de stock en una distribuidora veterinaria.",
+        solucion: "Sistema web con PHP, MySQL, JavaScript, lectura de códigos de barras y alertas automáticas.",
+        resultado: "Reducción de errores en inventario y detección oportuna de productos próximos a vencer."
+      },
+      "Mayakab – Tienda Artesanal": {
+        reto: "Dar visibilidad digital a productos artesanales locales con un proceso de compra claro.",
+        solucion: "Prototipo de e-commerce responsivo con catálogo administrable, carrito y base de datos relacional.",
+        resultado: "Experiencia de compra intuitiva que facilita la gestión de productos y clientes."
+      },
+      "Sistema de Gestión de Pedidos": {
+        reto: "Centralizar pedidos, historial de clientes y reportes de ventas en un solo panel administrativo.",
+        solucion: "Aplicación web con PHP, MySQL y JavaScript orientada a consulta rápida y generación de reportes.",
+        resultado: "Seguimiento ordenado de ventas diarias y mejor atención al cliente."
+      },
+      "Portafolio Personal": {
+        reto: "Presentar trayectoria, habilidades y proyectos con una experiencia limpia y profesional en cualquier dispositivo.",
+        solucion: "Diseño UI/UX minimalista con HTML5, CSS3, jQuery, slider interactivo y formulario conectado a correo.",
+        resultado: "Carta de presentación lista para atraer clientes, colaboraciones y oportunidades laborales."
+      }
+    };
+
     $(".proy-btn-ir").click(function (e) {
       e.preventDefault();
-      $("#modal_titulo").text($(this).data("titulo"));
+      let titulo = $(this).data("titulo");
+      let caso = casosEstudio[titulo] || {
+        reto: "Resolver una necesidad operativa real con una interfaz clara y confiable.",
+        solucion: "Desarrollo web a medida combinando frontend responsivo y base de datos estructurada.",
+        resultado: "Flujo de trabajo más rápido, ordenado y fácil de usar."
+      };
+
+      $("#modal_titulo").text(titulo);
       $("#modal_desc").text($(this).data("desc"));
       $("#modal_img").attr("src", $(this).data("img"));
       $("#modal_fecha").text($(this).data("fecha"));
+      $("#modal_reto").text(caso.reto);
+      $("#modal_solucion").text(caso.solucion);
+      $("#modal_resultado").text(caso.resultado);
       $("#modal_proyecto").addClass("abierto");
     });
 
-    $("#btn_cerrar_modal, #modal_proyecto").click(function (e) {
-      if (e.target === this || $(e.target).closest("#btn_cerrar_modal").length) {
+    $("#btn_cerrar_modal, #modal_proyecto, #btn_modal_contacto").click(function (e) {
+      if (e.target === this || $(e.target).closest("#btn_cerrar_modal, #btn_modal_contacto").length) {
         $("#modal_proyecto").removeClass("abierto");
       }
     });
 
     $(".contacto-form").submit(function (e) {
       e.preventDefault();
-      $("#mensaje_exito").addClass("visible");
-      this.reset();
-      setTimeout(function () {
-        $("#mensaje_exito").removeClass("visible");
-      }, 4500);
+      let formulario = this;
+      let boton = $(formulario).find(".contacto-btn span");
+      boton.text("Enviando...");
+
+      $.ajax({
+        url: "https://formsubmit.co/ajax/chirodrigo497@gmail.com",
+        method: "POST",
+        data: $(formulario).serialize(),
+        dataType: "json",
+        success: function () {
+          $("#mensaje_exito").addClass("visible");
+          formulario.reset();
+          boton.text("Enviar mensaje");
+          setTimeout(function () {
+            $("#mensaje_exito").removeClass("visible");
+          }, 5000);
+        },
+        error: function () {
+          boton.text("Enviar mensaje");
+          formulario.submit();
+        }
+      });
     });
 
     $(window).scroll(function () {
